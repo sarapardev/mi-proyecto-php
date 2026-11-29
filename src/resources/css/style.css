@@ -44,6 +44,7 @@ a {
 .nav-links {
     display: flex;
     gap: 35px;
+    list-style: none;
 }
 
 .nav-links a {
@@ -194,6 +195,7 @@ a {
     font-weight: bold;
 }
 
+.city-info h2,
 .city-info h3 {
     font-size: 27px;
     margin: 12px 0;
@@ -260,6 +262,9 @@ a {
     max-width: 1100px;
     margin: auto;
 }
+
+
+
 
 .contact-info {
     display: flex;

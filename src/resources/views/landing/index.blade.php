@@ -11,7 +11,7 @@
 
         <span class="section-tag">Buscar prácticas es un rollo...</span>
 
-        <h1>Encuentra tus prácticas</h1>
+        <h1>Empresa de Sara</h1>
 
         <p>
             Conectamos estudiantes con empresas para encontrar

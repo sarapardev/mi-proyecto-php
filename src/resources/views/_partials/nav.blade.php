@@ -1,9 +1,8 @@
-<nav>
-    <ul>
-        <li><a href="{{ route('index') }}">Inicio</a></li>
-        <li><a href="{{ route('about') }}">Sobre nosotros</a></li>
-        <li><a href="{{ route('services') }}">Servicios</a></li>
-        <li><a href="{{ route('contact') }}">Contacto</a></li>
-          <li><a href="{{ route('contenido') }}">Contenido</a></li>
+<nav class="navbar" aria-label="Navegación principal">
+    <a class="logo" href="{{ route('index') }}">Empresa de Sara</a>
+    <ul class="nav-links">
+        <li><a href="{{ route('index') }}">Home</a></li>
+        <li><a href="{{ route('services') }}">Services</a></li>
+        <li><a href="{{ route('contact') }}">Contact</a></li>
     </ul>
 </nav>

@@ -1,15 +1,15 @@
 
 @extends('landing.layouts.landing')
 
-@section('title', 'Inicio | Empresa de Sara')
+@section('title', 'Contacto | Empresa de Sara')
 
 @section('header')
     <div class="hero">
         <div class="hero-content">
-            <span class="hero-subtitle">BIENVENIDOS A NUESTRA EMPRESA</span>
-            <h1>EMPRESA DE Sara</h1>
+            <span class="hero-subtitle">ESTAMOS A TU DISPOSICIÓN</span>
+            <h1>Contacto</h1>
             <div class="gold-line"></div>
-            <a href="#contacto" class="hero-button">CONTÁCTANOS</a>
+            <a href="#contacto" class="hero-button">VER DATOS DE CONTACTO</a>
         </div>
     </div>
 @endsection
@@ -36,34 +36,27 @@
         <div class="gold-line"></div>
     </div>
 
-    <div class="contact-owner">
-        Sara P.
-    </div>
+    <div class="contact-container">
+        <div class="contact-info">
+            <div class="contact-item">
+                <h3>Teléfono</h3>
+                <a href="tel:+34961234567">+34 961 234 567</a>
+            </div>
 
-    <div class="contact-grid">
+            <div class="contact-item">
+                <h3>Email</h3>
+                <a href="mailto:info@miempresa.com">info@miempresa.com</a>
+            </div>
 
-        <div class="contact-card">
-            <div class="contact-icon">☎</div>
-            <h3>Teléfono</h3>
-            <a href="tel:+34961234567">+34 961 234 567</a>
+            <div class="contact-item">
+                <h3>Dirección</h3>
+                <p>Calle Colón 10, Valencia, España</p>
+            </div>
         </div>
 
-        <div class="contact-card">
-            <div class="contact-icon">✉</div>
-            <h3>Email</h3>
-            <p>Escríbenos</p>
-            <a href="mailto:info@miempresa.com">
-                info@miempresa.com
-            </a>
+        <div class="contact-map">
+            <img src="{{ asset('assets/mapa-valencia.jpg') }}" alt="Mapa de ubicación en Valencia">
         </div>
-
-        <div class="contact-card">
-            <div class="contact-icon">⌖</div>
-            <h3>Dirección</h3>
-            
-            <span>Calle Colón 10, Valencia, España</span>
-        </div>
-
     </div>
 
 </section>

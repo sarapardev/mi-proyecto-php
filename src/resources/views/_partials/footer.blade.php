@@ -1,6 +1,6 @@
 <footer class="footer">
 
-div class="footer-content">
+<div class="footer-content">
 
         <div>
             <h3>EMPRESA DE Sara</h3>
@@ -16,8 +16,8 @@ div class="footer-content">
 
         <div>
             <h4>Contacto</h4>
-            <p>+34 961 234 567</p>
-            <p>info@sara.com</p>
+            <p><a href="tel:+34961234567">+34 961 234 567</a></p>
+            <p><a href="mailto:info@miempresa.com">info@miempresa.com</a></p>
         </div>
 
     </div>
