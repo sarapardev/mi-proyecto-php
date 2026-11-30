@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>@yield('title')</title>
-@vite(['resources/css/app.css', 'resources/css/style.css'])
+@vite([ 'resources/css/style.css'])
 </head>
 <body>
 
