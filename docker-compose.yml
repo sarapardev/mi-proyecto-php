@@ -1,3 +1,4 @@
+
 services:
     php:
         build:
@@ -40,7 +41,6 @@ services:
             MYSQL_USER: alumno
             MYSQL_PASSWORD: alumno
         ports:
-            # Para evitar colisiones con MySQL local del host puedes cambiar el puerto 3306 por otro, por ejemplo 3307:3306
             - "3307:3306"
         volumes:
             - dbdata:/var/lib/mysql
@@ -48,5 +48,6 @@ services:
             - ./docker/mysql/init:/docker-entrypoint-initdb.d:ro
         tmpfs:
             - /tmp
+
 volumes:
     dbdata:

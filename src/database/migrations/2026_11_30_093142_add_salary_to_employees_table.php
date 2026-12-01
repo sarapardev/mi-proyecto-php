@@ -12,7 +12,7 @@ return new class extends Migration
     public function up(): void
     {
         Schema::table('employees', function (Blueprint $table) {
-    $table->float('salary');
+    $table->float('salary')->after('emp_hire_date');
 });
     }
 
