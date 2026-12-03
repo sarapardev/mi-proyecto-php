@@ -1,15 +1,13 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use Symfony\Component\Routing\Loader\Configurator\Routes;
 use App\Http\Controllers\UserController;
-
 
 
 Route::get('/', [UserController::class, 'index'])->name('user.index');
 
-
-Route::view('/', 'landing.index')-> name('index');
+//quito el de index normal
+//Route::view('/', 'landing.index')-> name('index');
 Route::view('/about', 'landing.about')-> name('about');
 Route::view('/contenido', 'landing.contenido')-> name('contenido');
 Route::view('/services', 'landing.services')->name('services');
