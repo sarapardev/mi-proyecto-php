@@ -46,4 +46,11 @@ class User extends Authenticatable
             'password' => 'hashed',
         ];
     }
+    public function recursos()
+    
+{
+        
+return $this->hasMany(Recurso::class);
+    
+}
 }

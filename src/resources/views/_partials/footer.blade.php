@@ -9,14 +9,14 @@
 
         <div>
             <h4>Enlaces</h4>
-            <a href="{{ route('index') }}">Home</a>
+            <a href="{{ route('user.index') }}">Home</a>
             <a href="{{ route('services') }}">Services</a>
             <a href="{{ route('contact') }}">Contact</a>
         </div>
 
         <div>
             <h4>Contacto</h4>
-            <p><a href="tel:+34961234567">+34 961 234 567</a></p>
+            <p><a href="tel:+34961234567">+34 611 11 17</a></p>
             <p><a href="mailto:info@miempresa.com">info@miempresa.com</a></p>
         </div>
 
